@@ -1,0 +1,8 @@
+# robots.txt for Purvakshiba Chauhan Portfolio
+# Canonical domain: https://purvakshibachauhan.vercel.app/
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://purvakshibachauhan.vercel.app/sitemap.xml
